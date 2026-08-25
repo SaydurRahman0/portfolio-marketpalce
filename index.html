@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevCraft – Full-Stack Developer Portfolio & Project Marketplace</title>
+    <meta name="description" content="Personal developer portfolio, showcase, and digital project marketplace by Saydur Rahman. Production-ready web applications, SaaS templates, and custom software solutions." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+      (function () {
+        try {
+          let current = window;
+          while (current) {
+            const desc = Object.getOwnPropertyDescriptor(current, 'fetch');
+            if (desc && desc.get && !desc.set) {
+              const origGet = desc.get;
+              let customFetch = null;
+              try {
+                Object.defineProperty(current, 'fetch', {
+                  get: function () {
+                    return customFetch || origGet.call(this);
+                  },
+                  set: function (fn) {
+                    customFetch = fn;
+                  },
+                  configurable: true,
+                  enumerable: desc.enumerable !== false,
+                });
+              } catch (e) {
+                try {
+                  Object.defineProperty(window, 'fetch', {
+                    get: function () {
+                      return customFetch || origGet.call(window);
+                    },
+                    set: function (fn) {
+                      customFetch = fn;
+                    },
+                    configurable: true,
+                    enumerable: true,
+                  });
+                } catch (_) {}
+              }
+            }
+            current = Object.getPrototypeOf(current);
+          }
+        } catch (_) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#050505] text-[#E0E0E0] antialiased selection:bg-blue-600 selection:text-white min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

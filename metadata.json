@@ -1,0 +1,6 @@
+{
+  "name": "DevCraft Portfolio & Marketplace",
+  "description": "Full-stack developer portfolio and digital project marketplace with showcase, manual payment orders, reviews, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
